@@ -1,0 +1,258 @@
+{
+  "travel_month": "2027-01",
+  "generated_at": "2026-12-31T06:35:10+00:00",
+  "source": "milelion",
+  "source_url": "https://milelion.com/2026/12/15/singapore-airlines-krisflyer-spontaneous-escapes-for-january-2027-announced/",
+  "booking_window": {
+    "start": "2026-12-15",
+    "end": "2026-12-31"
+  },
+  "travel_window": {
+    "start": "2027-01-01",
+    "end": "2027-01-31"
+  },
+  "discount_pct": 30,
+  "deals": [
+    {
+      "origin": "Singapore",
+      "destination": "Denpasar (Bali)",
+      "route_label": "Singapore → Denpasar (Bali)",
+      "cabin": "business",
+      "miles": 15400,
+      "notes": "Flights: SQ934. Blackout dates: 1 January, 3 January, 6-7 January, 14 January, 22-24 January 2027."
+    },
+    {
+      "origin": "Denpasar (Bali)",
+      "destination": "Singapore",
+      "route_label": "Denpasar (Bali) → Singapore",
+      "cabin": "business",
+      "miles": 15400,
+      "notes": "Flights: SQ947, SQ949. Blackout dates: 1-5 January 2027."
+    },
+    {
+      "origin": "Singapore",
+      "destination": "Jakarta",
+      "route_label": "Singapore → Jakarta",
+      "cabin": "business",
+      "miles": 15400,
+      "notes": "Flights: SQ950, SQ952. Blackout dates: 1-13 January 2027."
+    },
+    {
+      "origin": "Jakarta",
+      "destination": "Singapore",
+      "route_label": "Jakarta → Singapore",
+      "cabin": "business",
+      "miles": 15400,
+      "notes": "Flights: SQ951, SQ961, SQ963, SQ965, SQ967. Blackout dates: 1-6 January 2027."
+    },
+    {
+      "origin": "Singapore",
+      "destination": "Kuala Lumpur",
+      "route_label": "Singapore → Kuala Lumpur",
+      "cabin": "business",
+      "miles": 15400,
+      "notes": "Flights: SQ106, SQ108, SQ122, SQ126. Blackout dates: -."
+    },
+    {
+      "origin": "Kuala Lumpur",
+      "destination": "Singapore",
+      "route_label": "Kuala Lumpur → Singapore",
+      "cabin": "business",
+      "miles": 15400,
+      "notes": "Flights: SQ103, SQ105, SQ107. Blackout dates: 2-3 January 2027."
+    },
+    {
+      "origin": "Singapore",
+      "destination": "Surabaya",
+      "route_label": "Singapore → Surabaya",
+      "cabin": "business",
+      "miles": 15400,
+      "notes": "Flights: SQ922, SQ928. Blackout dates: 1-11 January 2027."
+    },
+    {
+      "origin": "Surabaya",
+      "destination": "Singapore",
+      "route_label": "Surabaya → Singapore",
+      "cabin": "business",
+      "miles": 15400,
+      "notes": "Flights: SQ923, SQ927, SQ929. Blackout dates: 1-5 January 2027."
+    },
+    {
+      "origin": "Singapore",
+      "destination": "Bangkok",
+      "route_label": "Singapore → Bangkok",
+      "cabin": "business",
+      "miles": 17500,
+      "notes": "Flights: SQ706, SQ714, SQ720. Blackout dates: 15 January 2027."
+    },
+    {
+      "origin": "Bangkok",
+      "destination": "Singapore",
+      "route_label": "Bangkok → Singapore",
+      "cabin": "business",
+      "miles": 17500,
+      "notes": "Flights: SQ705, SQ707, SQ719. Blackout dates: 1-5 January, 10 January, 17 January, 24 January, 31 January 2027."
+    },
+    {
+      "origin": "Hanoi",
+      "destination": "Singapore",
+      "route_label": "Hanoi → Singapore",
+      "cabin": "business",
+      "miles": 17500,
+      "notes": "Flights: SQ191. Blackout dates: 1-10 January, 13 January, 15-17 January, 21-22 January, 25 January, 27-28 January 2027."
+    },
+    {
+      "origin": "Singapore",
+      "destination": "Ho Chi Minh City",
+      "route_label": "Singapore → Ho Chi Minh City",
+      "cabin": "business",
+      "miles": 17500,
+      "notes": "Flights: SQ178, SQ184, SQ186, SQ188. Blackout dates: -."
+    },
+    {
+      "origin": "Ho Chi Minh City",
+      "destination": "Singapore",
+      "route_label": "Ho Chi Minh City → Singapore",
+      "cabin": "business",
+      "miles": 17500,
+      "notes": "Flights: SQ177, SQ187, SQ185. Blackout dates: 1-7 January, 10 January, 17 January, 21 January 2027."
+    },
+    {
+      "origin": "Singapore",
+      "destination": "Manila",
+      "route_label": "Singapore → Manila",
+      "cabin": "business",
+      "miles": 17500,
+      "notes": "Flights: SQ912. Blackout dates: 1-10 January, 12-13 January, 15 January, 17-18 January, 27-30 January 2027."
+    },
+    {
+      "origin": "Manila",
+      "destination": "Singapore",
+      "route_label": "Manila → Singapore",
+      "cabin": "business",
+      "miles": 17500,
+      "notes": "Flights: SQ913, SQ917. Blackout dates: 1-13 January, 17-19 January, 29 January 2027."
+    },
+    {
+      "origin": "Singapore",
+      "destination": "Phuket",
+      "route_label": "Singapore → Phuket",
+      "cabin": "business",
+      "miles": 17500,
+      "notes": "Flights: SQ724, SQ726. Blackout dates: 2 January, 7-9 January, 11-16 January, 19 January, 21-22 January, 28-29 January 2027."
+    },
+    {
+      "origin": "Phuket",
+      "destination": "Singapore",
+      "route_label": "Phuket → Singapore",
+      "cabin": "business",
+      "miles": 17500,
+      "notes": "Flights: SQ723. Blackout dates: 1-10 January, 15-16 January, 18-21 January, 23-25 January, 27 January, 30 January 2027."
+    },
+    {
+      "origin": "Singapore",
+      "destination": "Yangon",
+      "route_label": "Singapore → Yangon",
+      "cabin": "business",
+      "miles": 17500,
+      "notes": "Flights: SQ762. Blackout dates: -."
+    },
+    {
+      "origin": "Yangon",
+      "destination": "Singapore",
+      "route_label": "Yangon → Singapore",
+      "cabin": "business",
+      "miles": 17500,
+      "notes": "Flights: SQ761. Blackout dates: -."
+    },
+    {
+      "origin": "Singapore",
+      "destination": "Hangzhou",
+      "route_label": "Singapore → Hangzhou",
+      "cabin": "business",
+      "miles": 24850,
+      "notes": "Flights: SQ838. Blackout dates: 7 January, 9 January 2027."
+    },
+    {
+      "origin": "Hangzhou",
+      "destination": "Singapore",
+      "route_label": "Hangzhou → Singapore",
+      "cabin": "business",
+      "miles": 24850,
+      "notes": "Flights: SQ839. Blackout dates: 1-13 January, 15 January, 17 January, 27 January, 30-31 January 2027."
+    },
+    {
+      "origin": "Singapore",
+      "destination": "Beijing (Daxing)",
+      "route_label": "Singapore → Beijing (Daxing)",
+      "cabin": "business",
+      "miles": 31500,
+      "notes": "Flights: SQ810. Blackout dates: -."
+    },
+    {
+      "origin": "Singapore",
+      "destination": "Shanghai",
+      "route_label": "Singapore → Shanghai",
+      "cabin": "business",
+      "miles": 31500,
+      "notes": "Flights: SQ828, SQ836. Blackout dates: 1-3 January, 11 January, 29-31 January 2027."
+    },
+    {
+      "origin": "Singapore",
+      "destination": "Ahmedabad",
+      "route_label": "Singapore → Ahmedabad",
+      "cabin": "business",
+      "miles": 31500,
+      "notes": "Flights: SQ504. Blackout dates: 2-15 January, 18 January 2027."
+    },
+    {
+      "origin": "Singapore",
+      "destination": "Dhaka",
+      "route_label": "Singapore → Dhaka",
+      "cabin": "business",
+      "miles": 31500,
+      "notes": "Flights: SQ446. Blackout dates: -."
+    },
+    {
+      "origin": "Dhaka",
+      "destination": "Singapore",
+      "route_label": "Dhaka → Singapore",
+      "cabin": "business",
+      "miles": 31500,
+      "notes": "Flights: SQ447. Blackout dates: 6 January, 10 January 2027."
+    },
+    {
+      "origin": "Singapore",
+      "destination": "Hyderabad",
+      "route_label": "Singapore → Hyderabad",
+      "cabin": "business",
+      "miles": 31500,
+      "notes": "Flights: SQ522. Blackout dates: 2-6 January, 12 January, 21 January, 31 January 2027."
+    },
+    {
+      "origin": "Darwin",
+      "destination": "Singapore",
+      "route_label": "Darwin → Singapore",
+      "cabin": "business",
+      "miles": 29750,
+      "notes": "Flights: SQ252, SQ254. Blackout dates: 1-10 January 2027."
+    },
+    {
+      "origin": "Adelaide",
+      "destination": "Singapore",
+      "route_label": "Adelaide → Singapore",
+      "cabin": "business",
+      "miles": 50400,
+      "notes": "Flights: SQ276, SQ278. Blackout dates: 1-17 January 2027."
+    },
+    {
+      "origin": "Brisbane",
+      "destination": "Singapore",
+      "route_label": "Brisbane → Singapore",
+      "cabin": "business",
+      "miles": 50400,
+      "notes": "Flights: SQ266. Blackout dates: 1-10 January 2027."
+    }
+  ],
+  "extraction_notes": "Created 2026-12-31 for a publish requested by the owner. Source: MileLion article (15 Dec 2026), its embedded KrisFlyer map data (57 destinations + connections; 130 routes: 30 business, 22 premium economy, 78 economy). Deals list holds the business-class routes."
+}
